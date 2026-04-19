@@ -1,0 +1,152 @@
+{
+    "Title": "Stupid Dog",
+    "Credits": "Created by Angela Jodie Untalan (auntalan@ucsc.edu).",
+    "InitialLocation": "John R. Lewis",
+    "Locations": {
+        "John R. Lewis": {
+            "Body": "It's a bright sunny day, and you step outside your John R. Lewis apartment with the intent of spending money. Today is the day you're going to Santa Cruz's Antique Market! The Antique Market is downtown, so you need to get a ride. However, you don't have a car...",
+            "Choices": [
+                {
+                    "Text": "Bus Stop",
+                    "Target": "Bus Stop"
+                }
+            ]
+        },
+        "Bus Stop": {
+            "Body": "Deciding to take the bus (as per usual), you head over to the bus stop. Upon reaching there, you realize you should've probably checked if you have everything. Either way, you have to pick the correct bus to get to downtown!",
+            "Key": "wallet",
+            "Choices": [
+                {
+                    "Text": "Loop Bus",
+                    "Target": "Loop Bus"
+                },
+                {
+                    "Text": "Bus 11",
+                    "Target": "Bus 11"
+                },
+                {
+                    "Text": "Check for wallet",
+                    "Target": "Wallet Checked",
+                    "wallet": true
+                }
+            ]
+        },
+        "Wallet Checked": {
+            "Body": "You check if you have everything and... you can't find your wallet. Looking around, you see you accidentally left your wallet on the bench near the bus stop! Good thing you checked. Onwards to picking a bus!",
+            "Choices":[
+                {
+                    "Text": "Loop Bus",
+                    "Target": "Loop Bus"
+                },
+                {
+                    "Text": "Bus 11",
+                    "Target": "Bus 11"
+                }
+            ]
+        },
+        "Loop Bus": {
+            "Body": "Picking to go on the loop bus once it arrives, you get on and inside feels a little stuffy. After sitting down, the bus starts again. You pass by a lot of bus stops and... wait why is it not turning the right way into downtown?",
+            "Choices": [
+                {
+                    "Text": "Uh Oh",
+                    "Target": "Beyond"
+                }
+            ]
+        },
+        "Bus 11": {
+            "Body": "Once making up your mind to go on Bus 11, the bus conveniently arrives right on time! Upon getting on, it looks like it's packed with students! They all must be going downtown as well.",
+            "Choices": [
+                {
+                    "Text": "Downtown Bus Stop",
+                    "Target": "Downtown Bus Stop"
+                }
+            ]
+        },
+        "Downtown Bus Stop": {
+            "Body": "You made it downtown! After getting off the bus and saying thanks to the bus driver, you can see a line of tents spanning the road. It's finally time to explore and enjoy the",
+            "Choices": [
+                {
+                    "Text": "Antique Market!",
+                    "Target": "Antique Market"
+                }
+            ]
+        },
+        "Antique Market": {
+            "Body": "Approaching the initial line of tents you saw, you find that the several tents are displaying their respective antique-esque items. It looks like a huge market, and you're at a crossroads. Not wanting to waste any more time in your day, you decide to turn",
+            "Choices": [
+                {
+                    "Text": "Left",
+                    "Target": "Left Crossroad"
+                },
+                {
+                    "Text": "Right",
+                    "Target": "Right Crossroad"
+                }
+            ]
+        },
+        "Left Crossroad": {
+            "Body": "Turning left, you see a lot of cute tent-stalls, many of which are selling interesting looking clothing. Taking a closer look (at the clothes and the price tags) you decide they're not really your style. Guess there's nothing left to do but explore the rest of the Antique Market to the",
+            "Choices": [
+                {
+                    "Text": "Right",
+                    "Target": "Right Crossroad"
+                }
+            ]
+        },
+        "Right Crossroad": {
+            "Body": "Going to the right, you find more tent-stalls, all of which are displaying a lot of cute, antique-y trinkets. There's something you're willing to spend money on. You peruse around, checking each of the stalls out, until you find one that catches your eye. Someone is selling old, antqiue Beanie Baby plushies. Intrigued, you approach",
+            "Choices": [
+                {
+                    "Text": "THE STALL",
+                    "Target": "The Stall"
+                }
+            ]
+        },
+        "The Stall":{
+            "Body": "You're at The Stall, amazed at how many cute little Beanie Baby plushies there are, many of which are ones you haven't seen before. There's different variations of cats, dogs, and bears, but there's one in particular you've had your eyes on: A small, red dog plush with two beady black eyes and a long snout, with an accompanying stout body and legs. It's so ugly you can't help but be intrigued over it.",
+            "Mechanism": "Rover",
+            "Choices":[
+                {
+                    "Text": "Leave The Stall",
+                    "Target":"Stall Exit"
+                }
+            ]
+        },
+        "Stall Exit":{
+            "Body": "You leave the stall with thoughts of that ugly red dog lingering in your mind. It was so silly looking, you just had to turn away. And, as you head towards the end of the line of tents, you come to terms with the fact that you'll never see him (the dog (plushie)) ever again."
+        },
+        "Touched Rover":{
+            "Body": "After picking up the dog, you look at the tag and realize its name is 'Rover'. As you think to yourself, 'It looks more like a Clifford than a Rover', the stall owner calls out from the back. He says, 'I'll give him to you for five bucks'. Five bucks??? 'I'll buy him for two.' He responds, 'How about three?'. Fine. You reach for your pockets and...",
+            "Choices":[
+                {
+                    "Text": "Check for your wallet",
+                    "Target": "No wallet",
+                    "Key": false
+                },
+                {
+                    "Text": "Check for your wallet and pay",
+                    "Target": "Five bucks",
+                    "Key": "wallet"
+                }
+            ]
+        },
+        "No wallet":{
+            "Body": "Uh oh. It's not there. You pat all around you, checking any possible pocket you may be wearing, and... nothing. Your wallet is gone. Your ID, your favorite wallet photos, and most importantly, your money, is gone. You look back up at the stall manager in horror. The stall manager looks sympathetically back. There's nothing left to do except go home and panic."
+        },
+        "Five bucks":{
+            "Body": "You grab out a five dollar bill. Handing it over to the stall vendor, he inspects it and says, 'Huh. So you DO have five dollars.' Uh oh. You panic. What was the point of bartering if you already had the amount you need? It was only five dollars anyways. Are you greedy? Ashamed and embarrassed, you say:",
+            "Choices":[
+                {
+                    "Text": "'Keep the extra dollar'",
+                    "Target": "Bruh"
+                }
+            ]
+        },
+        "Bruh":{
+            "Body": "Bruh. Why would you do that. You already had the deal. Why would you say that. All you needed to do was walk away. And for what. A stupid red dog? You place down four dollars on the table anyways. The vendor looks confused. And you turn away. You leave the Antique Market. You go home. And you reflect on what you did. All of this. For a stupid dog."
+        },
+        "Beyond": {
+            "Body": "I think the bus looping around the campus... You're not going to make it downtown in time for the market! :("
+        }
+    }
+}
